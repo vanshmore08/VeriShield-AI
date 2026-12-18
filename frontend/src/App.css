@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+}
+
+.app {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 40px;
+  background: white;
+  border-radius: 16px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 42px;
+}
+
+h3 {
+  margin-top: 25px;
+}
+
+.status {
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #eef6ff;
+}
+
+.error {
+  color: red;
+}

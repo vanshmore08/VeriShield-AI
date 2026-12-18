@@ -1,0 +1,45 @@
+﻿# Python environments
+.venv/
+.venv*/
+venv/
+.ocr-venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Uploaded documents and generated reports
+backend/uploads/
+backend/reports/
+sample_documents/
+
+# Frontend dependencies and builds
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+dist-ssr/
+
+# Logs and local databases
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary backups and old versions
+**/*backup*
+**/*before*
+backend/ocr_test.png
+
+# Duplicate unused face models
+backend/app/models/face/
